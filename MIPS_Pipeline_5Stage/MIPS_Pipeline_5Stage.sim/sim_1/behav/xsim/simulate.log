@@ -1,0 +1,23 @@
+Time resolution is 1 ps
+=========================================================================================
+                 MO PHONG MIPS PIPELINE 5 TANG (CO FORWARDING & HAZARD)                  
+=========================================================================================
+[Chu ky  1 |  15 ns] IF_PC=04 | ID_Instr=2010000a | EX_ALU= 0 (FwdA=00,FwdB=00) | Stall=0 | Flush=0 || $16= 0, $17= 0, $18= 0, $19= 0, $20= 0, $21= 0, RAM[1]= 0
+[Chu ky  2 |  25 ns] IF_PC=08 | ID_Instr=20110005 | EX_ALU=10 (FwdA=00,FwdB=00) | Stall=0 | Flush=0 || $16= 0, $17= 0, $18= 0, $19= 0, $20= 0, $21= 0, RAM[1]= 0
+[Chu ky  3 |  35 ns] IF_PC=0c | ID_Instr=02119020 | EX_ALU= 5 (FwdA=00,FwdB=00) | Stall=0 | Flush=0 || $16= 0, $17= 0, $18= 0, $19= 0, $20= 0, $21= 0, RAM[1]= 0
+[Chu ky  4 |  45 ns] IF_PC=10 | ID_Instr=ac120004 | EX_ALU=15 (FwdA=01,FwdB=10) | Stall=0 | Flush=0 || $16= 0, $17= 0, $18= 0, $19= 0, $20= 0, $21= 0, RAM[1]= 0
+[Chu ky  5 |  55 ns] IF_PC=14 | ID_Instr=8c130004 | EX_ALU= 4 (FwdA=00,FwdB=10) | Stall=0 | Flush=0 || $16=10, $17= 0, $18= 0, $19= 0, $20= 0, $21= 0, RAM[1]= 0
+[Chu ky  6 |  65 ns] IF_PC=18 | ID_Instr=12530001 | EX_ALU= 4 (FwdA=00,FwdB=00) | Stall=1 | Flush=0 || $16=10, $17= 5, $18= 0, $19= 0, $20= 0, $21= 0, RAM[1]= 0
+[Chu ky  7 |  75 ns] IF_PC=18 | ID_Instr=12530001 | EX_ALU= 0 (FwdA=00,FwdB=00) | Stall=0 | Flush=0 || $16=10, $17= 5, $18=15, $19= 0, $20= 0, $21= 0, RAM[1]=15
+[Chu ky  8 |  85 ns] IF_PC=1c | ID_Instr=20140063 | EX_ALU= 0 (FwdA=00,FwdB=01) | Stall=0 | Flush=1 || $16=10, $17= 5, $18=15, $19= 0, $20= 0, $21= 0, RAM[1]=15
+[Chu ky  9 |  95 ns] IF_PC=1c | ID_Instr=00000000 | EX_ALU= 0 (FwdA=00,FwdB=00) | Stall=0 | Flush=0 || $16=10, $17= 5, $18=15, $19=15, $20= 0, $21= 0, RAM[1]=15
+[Chu ky 10 | 105 ns] IF_PC=20 | ID_Instr=20150025 | EX_ALU= 0 (FwdA=00,FwdB=00) | Stall=0 | Flush=0 || $16=10, $17= 5, $18=15, $19=15, $20= 0, $21= 0, RAM[1]=15
+[Chu ky 11 | 115 ns] IF_PC=24 | ID_Instr=08000008 | EX_ALU=37 (FwdA=00,FwdB=00) | Stall=0 | Flush=1 || $16=10, $17= 5, $18=15, $19=15, $20= 0, $21= 0, RAM[1]=15
+[Chu ky 12 | 125 ns] IF_PC=20 | ID_Instr=00000000 | EX_ALU= 0 (FwdA=00,FwdB=00) | Stall=0 | Flush=0 || $16=10, $17= 5, $18=15, $19=15, $20= 0, $21= 0, RAM[1]=15
+[Chu ky 13 | 135 ns] IF_PC=24 | ID_Instr=08000008 | EX_ALU= 0 (FwdA=00,FwdB=00) | Stall=0 | Flush=1 || $16=10, $17= 5, $18=15, $19=15, $20= 0, $21= 0, RAM[1]=15
+[Chu ky 14 | 145 ns] IF_PC=20 | ID_Instr=00000000 | EX_ALU= 0 (FwdA=00,FwdB=00) | Stall=0 | Flush=0 || $16=10, $17= 5, $18=15, $19=15, $20= 0, $21=37, RAM[1]=15
+[Chu ky 15 | 155 ns] IF_PC=24 | ID_Instr=08000008 | EX_ALU= 0 (FwdA=00,FwdB=00) | Stall=0 | Flush=1 || $16=10, $17= 5, $18=15, $19=15, $20= 0, $21=37, RAM[1]=15
+=========================================================================================
+ >>> KET QUA KIEM THU: PASS 100%! TAT CA THANH GHI VA RAM DEU CHINH XAC! <<<
+=========================================================================================
+$finish called at time : 166 ns : File "D:/RISC-V/MIPS_Pipeline_5Stage/tb_mips_top.v" Line 54

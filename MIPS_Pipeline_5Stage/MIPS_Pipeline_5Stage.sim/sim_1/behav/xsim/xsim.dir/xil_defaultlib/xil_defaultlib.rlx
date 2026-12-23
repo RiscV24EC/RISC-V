@@ -1,0 +1,8 @@
+0.7
+2020.2
+Jun 16 2026
+11:10:11
+D:/RISC-V/MIPS_Pipeline_5Stage/MIPS_Pipeline_5Stage.sim/sim_1/behav/xsim/glbl.v,1773749341,verilog,,,,glbl,,,,,,,,
+D:/RISC-V/MIPS_Pipeline_5Stage/mips_top.v,1792558296,verilog,,D:/RISC-V/MIPS_Pipeline_5Stage/module.v,,mips_top,,,../../../../../../Vivado/2026.1/Vivado/data/rsb/busdef,,,,,
+D:/RISC-V/MIPS_Pipeline_5Stage/module.v,1792558276,verilog,,D:/RISC-V/MIPS_Pipeline_5Stage/tb_mips_top.v,,EX_MEM_reg;ID_EX_reg;IF_ID_reg;MEM_WB_reg;adder;alu;alu_decoder;control_unit;dmem;forwarding_unit;hazard_unit;imem;main_decoder;mux2;mux3;pc_reg;regfile;sign_extend,,,../../../../../../Vivado/2026.1/Vivado/data/rsb/busdef,,,,,
+D:/RISC-V/MIPS_Pipeline_5Stage/tb_mips_top.v,1792823913,verilog,,,,tb_mips_top,,,../../../../../../Vivado/2026.1/Vivado/data/rsb/busdef,,,,,
